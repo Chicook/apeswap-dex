@@ -5,8 +5,8 @@
   "homepage": ".",
   "private": true,
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
@@ -58,6 +58,7 @@
     "lodash.flatmap": "^4.5.0",
     "multicodec": "^2.0.0",
     "multihashes": "^3.0.1",
+    "node-fetch": "^3.3.2",
     "polished": "^3.3.2",
     "react": "^17.0.1",
     "react-device-detect": "^1.6.2",
